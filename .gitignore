@@ -1,0 +1,5 @@
+bin/
+obj/
+*.exe
+*.dll
+model_data.json
